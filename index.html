@@ -1,0 +1,76 @@
+<title>What If Lab</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap">
+<style>
+/* Layout: a short studio homepage, one column: name + promise, what we make, the publishing app, where to watch, legal links */
+:root {
+  --bg: #f6f8f9; --surface: #ffffff; --ink: #14202a; --muted: #566572; --line: #dbe3e8; --accent: #0f7a78; --accent-soft: #e2f2f1;
+  --display: "Space Grotesk", "Segoe UI", system-ui, sans-serif; --body: "Inter", "Segoe UI", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg: #0f1519; --surface: #151d22; --ink: #e5ecef; --muted: #96a6b1; --line: #26333b; --accent: #4cc7c2; --accent-soft: #15302f; color-scheme: dark } }
+:root[data-theme="dark"] { --bg: #0f1519; --surface: #151d22; --ink: #e5ecef; --muted: #96a6b1; --line: #26333b; --accent: #4cc7c2; --accent-soft: #15302f; color-scheme: dark }
+body { background: var(--bg); color: var(--ink); font: 400 16px/1.65 var(--body); }
+.wrap { max-width: 46rem; margin: 0 auto; padding-block: 56px 72px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); display: flex; flex-direction: column; gap: 32px; }
+h1, h2 { font-family: var(--display); text-wrap: balance; color: var(--ink); margin: 0; }
+h1 { font-size: clamp(2.4rem, 7vw, 3.4rem); line-height: 1.05; font-weight: 700; }
+h1 .q { color: var(--accent); }
+h2 { font-size: 1.2rem; font-weight: 600; }
+p { margin: 0; }
+.lede { font-size: 1.15rem; color: var(--muted); max-width: 36rem; margin-top: 12px; }
+section { display: flex; flex-direction: column; gap: 10px; }
+.topics { display: flex; flex-wrap: wrap; gap: 8px; }
+.topic { background: var(--accent-soft); color: var(--ink); border: 1px solid var(--line); border-radius: 99px; padding: 4px 12px; font-size: 14px; font-weight: 500; }
+.links { display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); gap: 12px; }
+.link { display: flex; flex-direction: column; gap: 2px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; text-decoration: none; color: var(--ink); min-width: 0; }
+.link:hover { border-color: var(--accent); }
+.link:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.link b { font-family: var(--display); font-weight: 600; }
+.link span { color: var(--muted); font-size: 14px; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: 3px; }
+.contact { font-weight: 600; user-select: all; }
+footer { border-top: 1px solid var(--line); padding-top: 16px; color: var(--muted); font-size: 14px; display: flex; flex-wrap: wrap; gap: 16px; }
+</style>
+
+<main class="wrap">
+  <header>
+    <h1>What If Lab<span class="q">?</span></h1>
+    <p class="lede">Short animated stories that explain one surprising idea at a time: fun facts, “what if” questions and everyday knowledge, told by a narrator in about a minute.</p>
+  </header>
+
+  <section>
+    <h2>What we make</h2>
+    <div class="topics" aria-label="Topics">
+      <span class="topic">Fun facts</span><span class="topic">What if…?</span><span class="topic">Everyday knowledge</span>
+    </div>
+    <p>Each video is a 60–90 second vertical animation in English. A character meets a question, and the story shows the answer step by step. Every fact is checked before the video is made.</p>
+  </section>
+
+  <section>
+    <h2>The What If Lab app</h2>
+    <p>What If Lab uses its own private app to turn its ideas into finished videos and publish them to its own TikTok and YouTube accounts, through each platform's official sign-in and publishing API. The app is used only by What If Lab and has no public sign-up. Videos are made with AI tools and labeled as AI-generated.</p>
+  </section>
+
+  <section>
+    <h2>Watch</h2>
+    <div class="links">
+      <a class="link" href="https://www.tiktok.com/@what_if_lab0011" target="_blank" rel="noopener"><b>TikTok</b><span>@what_if_lab0011</span></a>
+      <a class="link" href="https://www.youtube.com/channel/UCzzcCr0QRnkdJVqk1rrcMcA" target="_blank" rel="noopener"><b>YouTube</b><span>WhatIf Lab</span></a>
+    </div>
+  </section>
+
+  <section>
+    <h2>Policies</h2>
+    <div class="links">
+      <a class="link" href="https://claude.ai/artifact/CESNA3jZQmNV2GUPEHptnt" target="_blank" rel="noopener"><b>Privacy Policy</b><span>What the app accesses and how it is kept</span></a>
+      <a class="link" href="https://claude.ai/artifact/CF1WCLTWG9XfC9Pqo5Jzpx" target="_blank" rel="noopener"><b>Terms of Service</b><span>How the app may be used</span></a>
+    </div>
+  </section>
+
+  <section>
+    <h2>Contact</h2>
+    <p><span class="contact">kamleong988@gmail.com</span></p>
+  </section>
+
+  <footer><span>© 2026 What If Lab</span><a href="https://claude.ai/artifact/CESNA3jZQmNV2GUPEHptnt" target="_blank" rel="noopener">Privacy</a><a href="https://claude.ai/artifact/CF1WCLTWG9XfC9Pqo5Jzpx" target="_blank" rel="noopener">Terms</a></footer>
+</main>
